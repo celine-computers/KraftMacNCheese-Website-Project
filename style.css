@@ -1,6 +1,11 @@
 * {
   box-sizing: border-box;
 }
+.hero-section {
+  background: #000080 url("KMC-PressAssets-12.jpg") no-repeat center / cover;
+}
+
+}
 
 body {
   margin: 0;
@@ -49,5 +54,7 @@ div.flex-container > div {
 @media screen and (max-width:600px) {
   div.flex-container {
     flex-direction: column;
+  h2 { text-align: center;
   }
+  p { text-align: center;
 }
