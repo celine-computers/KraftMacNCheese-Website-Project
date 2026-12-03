@@ -1,25 +1,25 @@
-header {
-  background-color: #f1f1f1;
-  padding: 10px;
+header { 
+  color:navy
   text-align: center;
-}
-
-div.flex-container {
-  display: flex;
-  flex-direction: row;
-}
-
-div.flex-container > div {
-  margin: 10px;
-}
-
-/* Use media query and show the flex items vertically if screen width is less than 600px */
-@media screen and (max-width:600px) {
-  div.flex-container {
-    flex-direction: column;
-  h2 { text-align: center;
+  }
+h1 { 
+  color:navy
+  text-align: center;
+  }
+  h2 { 
+    color:navy
+    text-align: center;
+  }
+h2 { 
+    color:navy
+    text-align: center;
   }
   p { text-align: center;
+   }
+p2 { text-align: center;
+   }
+p3 { text-align: center;
+   }
   footer { text-align: center;
 }
   body {
