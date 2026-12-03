@@ -1,44 +1,7 @@
-* {
-  box-sizing: border-box;
-}
-.hero-section {
-  background: #000080 url("KMC-PressAssets-12.jpg") no-repeat center / cover;
-}
-
-}
-
-body {
-  margin: 0;
-  padding: 0;
-}
-
 header {
   background-color: #f1f1f1;
   padding: 10px;
   text-align: center;
-}
-
-/* Style the topnav */
-ul.topnav {
-  display: flex;
-  list-style-type: none;
-  margin: 0;
-  padding: 0;
-  background-color: #333333;
-}
-
-/* Style links in topnav */
-ul.topnav li a {
-  display: block;
-  color: #f1f1f1;
-  padding: 14px 16px;
-  text-decoration: none;
-}
-
-/* Change color on hover */
-ul.topnav li a:hover {
-  background-color: #dddddd;
-  color: darkblue;
 }
 
 div.flex-container {
@@ -59,3 +22,7 @@ div.flex-container > div {
   p { text-align: center;
   footer { text-align: center;
 }
+  body {
+  background-color: rgb(73, 216, 230);
+}
+
