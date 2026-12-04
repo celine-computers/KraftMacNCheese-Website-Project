@@ -11,12 +11,17 @@ body {
   line-height: 1.6;
 }
 /*Header*/
-header{
-  background-color: #00338D
+header {
+  background-color: #00338D;
   color: #FFD200;
-  padding: 32px 20px;
+  padding: 28px 20px;
   text-align: center;
-  border-bottom: 5px soild #FFD200;
+  border-bottom: 4px solid #FFD200;
+}
+
+header .subtitle {
+  color: #FFFFFF;
+  margin-top: 6px;
 }
 
 header h1 {
@@ -26,12 +31,11 @@ header h1 {
 
 /*Navigation Menu*/
 ul.topnav {
-  list-style-type: none;
+  list-style: none;
   background-color: #FFD200;
-  display: flex:;
+  display: flex;
   justify-content: center;
   flex-wrap: wrap;
-  border-bottom: 3px solid #00338D;
 }
 
 ul.topnav li a:hover {
